@@ -1,0 +1,33 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label=<feature_9 &le; 11.5<br/>entropy = 0.998<br/>samples = 54576<br/>value = [25766, 28810]<br/>class = Lớp 1>, fillcolor="#eaf5fc"] ;
+1 [label=<feature_9 &le; 7.5<br/>entropy = 0.76<br/>samples = 24307<br/>value = [18968, 5339]<br/>class = Lớp 0>, fillcolor="#eca471"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label=<feature_9 &le; 5.5<br/>entropy = 0.34<br/>samples = 10980<br/>value = [10287.0, 693.0]<br/>class = Lớp 0>, fillcolor="#e78946"] ;
+1 -> 2 ;
+3 [label=<entropy = 0.131<br/>samples = 5795<br/>value = [5690, 105]<br/>class = Lớp 0>, fillcolor="#e5833d"] ;
+2 -> 3 ;
+4 [label=<entropy = 0.51<br/>samples = 5185<br/>value = [4597, 588]<br/>class = Lớp 0>, fillcolor="#e89152"] ;
+2 -> 4 ;
+5 [label=<feature_9 &le; 9.5<br/>entropy = 0.933<br/>samples = 13327<br/>value = [8681, 4646]<br/>class = Lớp 0>, fillcolor="#f3c4a3"] ;
+1 -> 5 ;
+6 [label=<entropy = 0.822<br/>samples = 6222<br/>value = [4622.0, 1600.0]<br/>class = Lớp 0>, fillcolor="#eead7e"] ;
+5 -> 6 ;
+7 [label=<entropy = 0.985<br/>samples = 7105<br/>value = [4059.0, 3046.0]<br/>class = Lớp 0>, fillcolor="#f9e0ce"] ;
+5 -> 7 ;
+8 [label=<feature_9 &le; 16.5<br/>entropy = 0.768<br/>samples = 30269<br/>value = [6798, 23471]<br/>class = Lớp 1>, fillcolor="#72b9ed"] ;
+0 -> 8 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+9 [label=<feature_9 &le; 14.5<br/>entropy = 0.924<br/>samples = 15847<br/>value = [5371, 10476]<br/>class = Lớp 1>, fillcolor="#9fcff2"] ;
+8 -> 9 ;
+10 [label=<entropy = 0.963<br/>samples = 10205<br/>value = [3957, 6248]<br/>class = Lớp 1>, fillcolor="#b6dbf5"] ;
+9 -> 10 ;
+11 [label=<entropy = 0.812<br/>samples = 5642<br/>value = [1414.0, 4228.0]<br/>class = Lớp 1>, fillcolor="#7bbeee"] ;
+9 -> 11 ;
+12 [label=<feature_9 &le; 20.5<br/>entropy = 0.466<br/>samples = 14422<br/>value = [1427, 12995]<br/>class = Lớp 1>, fillcolor="#4fa8e8"] ;
+8 -> 12 ;
+13 [label=<entropy = 0.598<br/>samples = 7875<br/>value = [1145, 6730]<br/>class = Lớp 1>, fillcolor="#5baee9"] ;
+12 -> 13 ;
+14 [label=<entropy = 0.256<br/>samples = 6547<br/>value = [282, 6265]<br/>class = Lớp 1>, fillcolor="#42a1e6"] ;
+12 -> 14 ;
+}
